@@ -5,11 +5,13 @@
   "project": "dynastywarriors_ps1_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 729/1,117 rows marked matched; 160,864/436,744 recorded bytes (36.83%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Documentation-only staging; public source or a release is needed for listing.",
+  "notes": "Snapshot 2026-12-14: 729/1,117 rows marked matched; 160,864/436,744 recorded bytes (36.83%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
   "$schema": "https://recomp.fyi/schema/v1.json",
   "original": {
     "serial": "SLUS-00438",
     "region": "North America",
     "sha1": "50069a04d8aafa3580fb25319173edfca050d23c"
-  }
+  },
+  "x-publication-approved": true,
+  "x-disposition": "published"
 }
